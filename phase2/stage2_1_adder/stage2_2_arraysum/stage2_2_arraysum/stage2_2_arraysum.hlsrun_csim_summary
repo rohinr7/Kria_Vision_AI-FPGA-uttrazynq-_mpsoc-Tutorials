@@ -1,0 +1,157 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum\\stage2_2_arraysum\\stage2_2_arraysum.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/06/25 20:24:18",
+ "timestampMillis": "1762457058799",
+ "buildStep": {
+  "cmdId": "6bb53ebf-6395-4557-bd37-4733c1b6f0d8",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum\\stage2_2_arraysum\\logs\\stage2_2_arraysum.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum\\hls_config.cfg --work_dir stage2_2_arraysum ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum\\hls_config.cfg",
+   "--work_dir",
+   "stage2_2_arraysum"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 20:24:18",
+ "timestampMillis": "1762457058800",
+ "status": {
+  "cmdId": "6bb53ebf-6395-4557-bd37-4733c1b6f0d8",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/06/25 20:24:23",
+ "timestampMillis": "1762457063739",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum\\sum_array.cpp",
+     "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum\\sum_array.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/06/25 20:24:23",
+ "timestampMillis": "1762457063741",
+ "buildStep": {
+  "cmdId": "6a675656-f0e6-4d58-923b-8e1281df4ee5",
+  "name": "",
+  "logFile": "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum\\stage2_2_arraysum\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_2_arraysum"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 20:24:23",
+ "timestampMillis": "1762457063742",
+ "status": {
+  "cmdId": "6a675656-f0e6-4d58-923b-8e1281df4ee5",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 20:24:27",
+ "timestampMillis": "1762457067925",
+ "status": {
+  "cmdId": "6a675656-f0e6-4d58-923b-8e1281df4ee5",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 20:24:28",
+ "timestampMillis": "1762457068081",
+ "status": {
+  "cmdId": "6bb53ebf-6395-4557-bd37-4733c1b6f0d8",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/06/25 20:24:28",
+ "timestampMillis": "1762457068082",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/06/25 20:24:28",
+ "timestampMillis": "1762457068082",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

@@ -1,0 +1,3 @@
+relativeroot=C:/Users/rohin/Desktop/Dream_project/vitis_projects/phase2/stage2_1_adder/stage2_2_arraysum
+original_argv=--mode hls --csim --config C:\Users\rohin\Desktop\Dream_project\vitis_projects\phase2\stage2_1_adder\stage2_2_arraysum\hls_config.cfg --work_dir stage2_2_arraysum 
+
