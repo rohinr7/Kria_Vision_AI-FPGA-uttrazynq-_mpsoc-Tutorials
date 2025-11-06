@@ -1,0 +1,11 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_add_ir
+Args:            
+  - Callee:          'add(int, int)'
+    DebugLoc:        { File: ../src/add.cpp, Line: 3, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_add_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

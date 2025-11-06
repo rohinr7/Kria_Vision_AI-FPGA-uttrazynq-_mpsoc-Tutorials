@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=add",
+      "-c",
+      "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\..\\src\\add.cpp"
+    ],
+    "file": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\..\\src\\add.cpp"
+  },
+  {
+    "directory": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\..\\src\\add_test.cpp"
+    ],
+    "file": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\..\\src\\add_test.cpp"
+  }
+]

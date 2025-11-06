@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\stage2_1_adder\\stage2_1_adder.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/06/25 11:43:22",
+ "timestampMillis": "1762425802026",
+ "buildStep": {
+  "cmdId": "6ca395fb-90a4-486b-aa1f-865e27e52e65",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\stage2_1_adder\\logs\\stage2_1_adder.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\hls_config.cfg --work_dir stage2_1_adder ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\hls_config.cfg",
+   "--work_dir",
+   "stage2_1_adder"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 11:43:22",
+ "timestampMillis": "1762425802027",
+ "status": {
+  "cmdId": "6ca395fb-90a4-486b-aa1f-865e27e52e65",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/06/25 11:43:28",
+ "timestampMillis": "1762425808111",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\src\\add.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/06/25 11:43:28",
+ "timestampMillis": "1762425808113",
+ "buildStep": {
+  "cmdId": "2bcfe0d3-7745-4553-bb1d-8e1848fb87a1",
+  "name": "",
+  "logFile": "C:/Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder\\stage2_1_adder\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\rohin\\Desktop\\Dream_project\\vitis_projects\\phase2\\stage2_1_adder\\stage2_1_adder"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 11:43:28",
+ "timestampMillis": "1762425808114",
+ "status": {
+  "cmdId": "2bcfe0d3-7745-4553-bb1d-8e1848fb87a1",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 11:43:32",
+ "timestampMillis": "1762425812233",
+ "status": {
+  "cmdId": "2bcfe0d3-7745-4553-bb1d-8e1848fb87a1",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/06/25 11:43:32",
+ "timestampMillis": "1762425812373",
+ "status": {
+  "cmdId": "6ca395fb-90a4-486b-aa1f-865e27e52e65",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/06/25 11:43:32",
+ "timestampMillis": "1762425812374",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/06/25 11:43:32",
+ "timestampMillis": "1762425812376",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
