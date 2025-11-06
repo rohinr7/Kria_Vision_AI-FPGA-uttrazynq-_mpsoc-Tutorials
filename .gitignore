@@ -1,0 +1,22 @@
+# Ignore HLS generated files
+**/solution*/**
+**/vitis-comp.json
+**/hls_config.cfg
+**/hls.project
+**/reports/**
+**/.Xil/**
+**/build/**
+**/log/**
+**/*.log
+**/*.jou
+**/*.rpt
+
+# IDE files
+_ide/
+.vscode/
+*.user
+*.db
+
+# OS junk
+.DS_Store
+Thumbs.db
